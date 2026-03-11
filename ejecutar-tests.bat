@@ -1,0 +1,3 @@
+@echo off
+echo Ejecutando pruebas unitarias con Vitest...
+call npm run test:unit
